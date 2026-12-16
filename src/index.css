@@ -50,10 +50,49 @@ body {
   color: #ffffff;
   background: #2563eb;
   text-decoration: none;
+  font: inherit;
   font-weight: 600;
+  cursor: pointer;
 }
 
 .button-link--secondary {
   color: #2563eb;
   background: #ffffff;
+}
+
+.login-card {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.login-hint {
+  color: #4b5563;
+}
+
+.form-field {
+  margin-top: 1.5rem;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.form-field input {
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.form-field input[aria-invalid='true'] {
+  border-color: #dc2626;
+}
+
+.error-text {
+  margin: 0.5rem 0 0;
+  color: #dc2626;
+  font-size: 0.9rem;
 }

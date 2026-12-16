@@ -24,11 +24,21 @@ A React application built as an assessment project. The app will include a login
 
 3. Open the local URL printed by Vite (usually `http://localhost:5173`).
 
+## Demo login
+
+Use this phone number to log in:
+
+```text
++254712345678
+```
+
+Other valid-format numbers will show an invalid-login message.
+
 ## Progress
 
 - [x] Step 1: Project scaffold and clean baseline
 - [x] Step 2: Pages and routing
-- [ ] Step 3: Login page with validation and mock login
+- [x] Step 3: Login page with validation and mock login
 - [ ] Step 4: Auth state and protected routes
 - [ ] Step 5: API service layer
 - [ ] Step 6: Main page with list and search
