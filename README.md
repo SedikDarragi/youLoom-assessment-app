@@ -6,7 +6,7 @@ A React application built as an assessment project. The app will include a login
 
 - React (JavaScript) + Vite
 - React Router for page navigation
-- (More tools will be added as the project progresses.)
+- Jest + React Testing Library for unit tests
 
 ## Setup
 
@@ -23,6 +23,12 @@ A React application built as an assessment project. The app will include a login
    ```
 
 3. Open the local URL printed by Vite (usually `http://localhost:5173`).
+
+4. Run the unit tests:
+
+   ```bash
+   npm test
+   ```
 
 ## Demo login
 
@@ -48,7 +54,7 @@ Users are fetched from `https://jsonplaceholder.typicode.com/users`.
 - [x] Step 4: Auth state and protected routes
 - [x] Step 5: API service layer
 - [x] Step 6: Main page with list and search
-- [ ] Step 7: Detail page
-- [ ] Step 8: UI polish and responsiveness
-- [ ] Step 9: Unit tests
+- [x] Step 7: Detail page
+- [x] Step 8: UI polish and responsiveness
+- [x] Step 9: Unit tests
 - [ ] Step 10: Documentation and submission
