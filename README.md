@@ -1,0 +1,38 @@
+# YouBloom Assessment App
+
+A React application built as an assessment project. The app will include a login page, a main list page with search, and a detail page using a public REST API.
+
+## Tech stack
+
+- React (JavaScript) + Vite
+- React Router for page navigation
+- (More tools will be added as the project progresses.)
+
+## Setup
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open the local URL printed by Vite (usually `http://localhost:5173`).
+
+## Progress
+
+- [x] Step 1: Project scaffold and clean baseline
+- [ ] Step 2: Pages and routing
+- [ ] Step 3: Login page with validation and mock login
+- [ ] Step 4: Auth state and protected routes
+- [ ] Step 5: API service layer
+- [ ] Step 6: Main page with list and search
+- [ ] Step 7: Detail page
+- [ ] Step 8: UI polish and responsiveness
+- [ ] Step 9: Unit tests
+- [ ] Step 10: Documentation and submission
