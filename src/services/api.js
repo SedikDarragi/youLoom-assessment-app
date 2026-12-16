@@ -4,7 +4,9 @@ async function request(path, signal) {
   const response = await fetch(`${BASE_URL}${path}`, { signal })
 
   if (!response.ok) {
-    throw new Error(`Request failed: ${response.status} ${response.statusText}`)
+    const error = new Error(`Request failed: ${response.status} ${response.statusText}`)
+    error.status = response.status
+    throw error
   }
 
   return response.json()
