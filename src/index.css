@@ -16,3 +16,44 @@ body {
   min-width: 320px;
   min-height: 100vh;
 }
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.page h1 {
+  margin-top: 0;
+}
+
+.card {
+  padding: 2rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.page-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.button-link {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.button-link--secondary {
+  color: #2563eb;
+  background: #ffffff;
+}

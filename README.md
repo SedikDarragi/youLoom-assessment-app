@@ -27,7 +27,7 @@ A React application built as an assessment project. The app will include a login
 ## Progress
 
 - [x] Step 1: Project scaffold and clean baseline
-- [ ] Step 2: Pages and routing
+- [x] Step 2: Pages and routing
 - [ ] Step 3: Login page with validation and mock login
 - [ ] Step 4: Auth state and protected routes
 - [ ] Step 5: API service layer

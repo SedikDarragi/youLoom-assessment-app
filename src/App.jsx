@@ -1,9 +1,32 @@
+import { Link, Route, Routes } from 'react-router-dom'
+import DetailPage from './pages/DetailPage.jsx'
+import LoginPage from './pages/LoginPage.jsx'
+import MainPage from './pages/MainPage.jsx'
+
+function NotFoundPage() {
+  return (
+    <main className="page">
+      <section className="card">
+        <h1>Page not found</h1>
+        <p>The page you are looking for does not exist.</p>
+        <div className="page-links">
+          <Link className="button-link" to="/">
+            Back to Main Page
+          </Link>
+        </div>
+      </section>
+    </main>
+  )
+}
+
 function App() {
   return (
-    <main style={{ padding: '2rem', fontFamily: 'system-ui, sans-serif' }}>
-      <h1>YouBloom Assessment App</h1>
-      <p>Project scaffold is ready.</p>
-    </main>
+    <Routes>
+      <Route path="/" element={<MainPage />} />
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/users/:id" element={<DetailPage />} />
+      <Route path="*" element={<NotFoundPage />} />
+    </Routes>
   )
 }
 
