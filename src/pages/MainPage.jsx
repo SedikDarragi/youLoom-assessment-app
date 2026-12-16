@@ -1,6 +1,15 @@
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
+import { useAuth } from '../context/useAuth.js'
 
 function MainPage() {
+  const { logout } = useAuth()
+  const navigate = useNavigate()
+
+  function handleLogout() {
+    logout()
+    navigate('/login', { replace: true })
+  }
+
   return (
     <main className="page">
       <section className="card">
@@ -10,9 +19,13 @@ function MainPage() {
           <Link className="button-link" to="/users/1">
             Open sample detail
           </Link>
-          <Link className="button-link button-link--secondary" to="/login">
-            Go to Login
-          </Link>
+          <button
+            className="button-link button-link--secondary"
+            type="button"
+            onClick={handleLogout}
+          >
+            Log out
+          </button>
         </div>
       </section>
     </main>

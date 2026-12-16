@@ -34,12 +34,14 @@ Use this phone number to log in:
 
 Other valid-format numbers will show an invalid-login message.
 
+Login state is saved in `localStorage` under `youbloom:isLoggedIn`. Use the **Log out** button on the Main Page to clear it.
+
 ## Progress
 
 - [x] Step 1: Project scaffold and clean baseline
 - [x] Step 2: Pages and routing
 - [x] Step 3: Login page with validation and mock login
-- [ ] Step 4: Auth state and protected routes
+- [x] Step 4: Auth state and protected routes
 - [ ] Step 5: API service layer
 - [ ] Step 6: Main page with list and search
 - [ ] Step 7: Detail page

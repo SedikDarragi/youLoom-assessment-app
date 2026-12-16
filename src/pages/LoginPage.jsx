@@ -1,12 +1,17 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
-import { DEMO_PHONE, mockLogin } from '../services/auth.js'
+import { Navigate, useLocation, useNavigate } from 'react-router-dom'
+import { useAuth } from '../context/useAuth.js'
+import { DEMO_PHONE } from '../services/auth.js'
 import { validatePhone } from '../utils/validatePhone.js'
 
 function LoginPage() {
   const [phone, setPhone] = useState('')
   const [error, setError] = useState('')
   const navigate = useNavigate()
+  const location = useLocation()
+  const { isLoggedIn, login } = useAuth()
+
+  const returnTo = location.state?.from?.pathname || '/'
 
   function handleSubmit(event) {
     event.preventDefault()
@@ -17,13 +22,13 @@ function LoginPage() {
       return
     }
 
-    if (!mockLogin(phone)) {
+    if (!login(phone)) {
       setError(`Invalid phone number. Use ${DEMO_PHONE} for this demo.`)
       return
     }
 
     setError('')
-    navigate('/')
+    navigate(returnTo, { replace: true })
   }
 
   function handleChange(event) {
@@ -32,6 +37,10 @@ function LoginPage() {
     if (error) {
       setError('')
     }
+  }
+
+  if (isLoggedIn) {
+    return <Navigate to={returnTo} replace />
   }
 
   return (

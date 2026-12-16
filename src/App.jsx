@@ -1,4 +1,5 @@
 import { Link, Route, Routes } from 'react-router-dom'
+import ProtectedRoute from './components/ProtectedRoute.jsx'
 import DetailPage from './pages/DetailPage.jsx'
 import LoginPage from './pages/LoginPage.jsx'
 import MainPage from './pages/MainPage.jsx'
@@ -22,9 +23,23 @@ function NotFoundPage() {
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<MainPage />} />
+      <Route
+        path="/"
+        element={
+          <ProtectedRoute>
+            <MainPage />
+          </ProtectedRoute>
+        }
+      />
       <Route path="/login" element={<LoginPage />} />
-      <Route path="/users/:id" element={<DetailPage />} />
+      <Route
+        path="/users/:id"
+        element={
+          <ProtectedRoute>
+            <DetailPage />
+          </ProtectedRoute>
+        }
+      />
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
   )
