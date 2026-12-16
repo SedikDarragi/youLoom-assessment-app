@@ -96,3 +96,128 @@ body {
   color: #dc2626;
   font-size: 0.9rem;
 }
+
+.main-card {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.page-header p {
+  margin: 0.25rem 0 0;
+  color: #4b5563;
+}
+
+.search-bar {
+  margin: 1.5rem 0 1rem;
+}
+
+.search-bar label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.status-message {
+  padding: 1rem;
+  border-radius: 8px;
+  color: #4b5563;
+  background: #f3f4f6;
+}
+
+.status-message--error {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.result-count {
+  margin: 0.75rem 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.user-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.user-card__link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  color: inherit;
+  background: #ffffff;
+  text-decoration: none;
+}
+
+.user-card__link:hover,
+.user-card__link:focus-visible {
+  border-color: #2563eb;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+}
+
+.user-card__avatar {
+  display: grid;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  color: #1d4ed8;
+  background: #dbeafe;
+  font-weight: 700;
+}
+
+.user-card__body {
+  display: grid;
+  min-width: 0;
+  gap: 0.15rem;
+}
+
+.user-card__name {
+  color: #111827;
+}
+
+.user-card__meta {
+  overflow: hidden;
+  color: #6b7280;
+  font-size: 0.9rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.user-card__arrow {
+  margin-left: auto;
+  color: #2563eb;
+  font-size: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .page-header {
+    flex-direction: column;
+  }
+
+  .user-card__arrow {
+    display: none;
+  }
+}

@@ -47,7 +47,7 @@ Users are fetched from `https://jsonplaceholder.typicode.com/users`.
 - [x] Step 3: Login page with validation and mock login
 - [x] Step 4: Auth state and protected routes
 - [x] Step 5: API service layer
-- [ ] Step 6: Main page with list and search
+- [x] Step 6: Main page with list and search
 - [ ] Step 7: Detail page
 - [ ] Step 8: UI polish and responsiveness
 - [ ] Step 9: Unit tests
